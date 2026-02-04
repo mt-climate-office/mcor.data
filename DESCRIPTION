@@ -1,0 +1,64 @@
+Package: mcor
+Title: The Core Montana Climate Office R Package
+Version: 0.2.0
+Authors@R: person("Kyle", "Bocinsky", email = "kyle.bocinsky@umontana.edu", role = c("aut", "cre"))
+Description: The Montana Climate Office is an independent state-designated body that provides 
+    Montanans with high-quality, timely, relevant, and scientifically based 
+    climate information and services. The mcor package is the base R package 
+    for the Montana Climate Office R products. It contains useful data such as 
+    county and climate division maps, as well as commonly used functions 
+    including standard web and print map templates.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.1.1
+Roxygen: list(markdown = TRUE)
+Depends: R (>= 3.4.0)
+Imports: 
+    ggplot2,
+    raster,
+    magrittr,
+    sf,
+    lwgeom,
+    rmapshaper,
+    FedData,
+    dplyr,
+    purrr,
+    readr,
+    stringr,
+    tidyr,
+    rhdf5,
+    smapr (>= 0.2.1),
+    xml2,
+    httr,
+    lubridate,
+    methods,
+    ncdf4,
+    units,
+    thredds (>= 0.0.1),
+    rvest,
+    biwavelet,
+    fst,
+    fasterize,
+    matrixStats,
+    tibble,
+    tmap,
+    leaflet,
+    leafem,
+    htmlwidgets,
+    leaflet.extras,
+    keyring
+Suggests: 
+    testthat,
+    covr,
+    knitr,
+    rmarkdown,
+    tidyverse,
+    htmltools,
+    RColorBrewer,
+    mapview,
+    kableExtra
+VignetteBuilder: knitr
+Remotes: 
+    ropensci/smapr,
+    mt-climate-office/thredds

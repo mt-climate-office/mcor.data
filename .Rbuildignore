@@ -1,0 +1,16 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^CONDUCT\.md$
+^data-raw$
+^README\.Rmd$
+^README-.*\.png$
+^\.travis\.yml$
+^codecov\.yml$
+^Icon $
+^Icon$
+Icon
+^data/Icon\r$
+^/Icon\r$
+^docs$
+^vignettes/data$
+^vignettes/future-swe_cache$
